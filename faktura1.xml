@@ -12,9 +12,10 @@
     <nip>1111111111</nip>
   </nabywca>
   <pozycje>
-    <pozycja><nazwa>Mysz</nazwa><ilosc>1</ilosc><cena>50.00</cena></pozycja>
-    <pozycja><nazwa>Klawiatura</nazwa><ilosc>1</ilosc><cena>120.00</cena></pozycja>
-    <pozycja><nazwa>Mysz</nazwa><ilosc>2</ilosc><cena>50.00</cena></pozycja>
+    <pozycja><nazwa>Mysz</nazwa><ilosc>1</ilosc><cena>150.00</cena></pozycja>
+    <pozycja><nazwa>Klawiatura</nazwa><ilosc>1</ilosc><cena>320.00</cena></pozycja>
+    <pozycja><nazwa>Mysz</nazwa><ilosc>2</ilosc><cena>150.00</cena></pozycja>
     <pozycja><nazwa>Monitor</nazwa><ilosc>1</ilosc><cena>899.00</cena></pozycja>
+    <pozycja><nazwa>Podkładka</nazwa><ilosc>1</ilosc><cena>79.00</cena></pozycja>
   </pozycje>
 </faktura>
