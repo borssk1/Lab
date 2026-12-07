@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="faktura.xsl"?>
+<faktura numer="1/12/2026" data="2026-12-07" vat="23" styl="styl1.css">
+  <sprzedawca>
+    <nazwa>Komputerek Sp. z o.o.</nazwa>
+    <adres>ul. Przykładowa 1, 00-001 Warszawa</adres>
+    <nip>0000000000</nip>
+  </sprzedawca>
+  <nabywca>
+    <nazwa>Jan Przykładowy</nazwa>
+    <adres>ul. Testowa 5, 30-001 Kraków</adres>
+    <nip>1111111111</nip>
+  </nabywca>
+  <pozycje>
+    <pozycja><nazwa>Mysz</nazwa><ilosc>1</ilosc><cena>50.00</cena></pozycja>
+    <pozycja><nazwa>Klawiatura</nazwa><ilosc>1</ilosc><cena>120.00</cena></pozycja>
+    <pozycja><nazwa>Mysz</nazwa><ilosc>2</ilosc><cena>50.00</cena></pozycja>
+    <pozycja><nazwa>Monitor</nazwa><ilosc>1</ilosc><cena>899.00</cena></pozycja>
+  </pozycje>
+</faktura>
