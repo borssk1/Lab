@@ -2,10 +2,8 @@
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:output method="html" encoding="UTF-8"/>
 
-  <!-- polski zapis kwot: 1 234,50 -->
   <xsl:decimal-format name="pl" decimal-separator="," grouping-separator=" "/>
 
-  <!-- grupowanie: ta sama nazwa i ta sama cena = jeden wiersz -->
   <xsl:key name="produkty" match="pozycja" use="concat(nazwa, '|', cena)"/>
 
   <xsl:template match="/faktura">
@@ -39,7 +37,6 @@
               <th>Cena netto</th>
               <th>Wartość netto</th>
             </tr>
-            <!-- bierzemy tylko pierwsze wystąpienie każdego produktu -->
             <xsl:for-each select="pozycje/pozycja[generate-id() = generate-id(key('produkty', concat(nazwa, '|', cena))[1])]">
               <xsl:variable name="ilosc" select="sum(key('produkty', concat(nazwa, '|', cena))/ilosc)"/>
               <tr>
@@ -69,14 +66,12 @@
     </html>
   </xsl:template>
 
-  <!-- dane firmy -->
   <xsl:template match="sprzedawca | nabywca">
     <p><xsl:value-of select="nazwa"/></p>
     <p><xsl:value-of select="adres"/></p>
     <p>NIP: <xsl:value-of select="nip"/></p>
   </xsl:template>
 
-  <!-- suma ilość * cena dla wszystkich pozycji (XSL 1.0 wymaga rekurencji) -->
   <xsl:template name="suma">
     <xsl:param name="lista"/>
     <xsl:param name="wynik" select="0"/>
