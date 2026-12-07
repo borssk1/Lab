@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="faktura.xsl"?>
-<faktura numer="1/12/2026" data="2026-12-07" vat="23" styl="styl1.css">
+<faktura numer="1/12/2026" data="2026-12-07" sprzedaz="2026-12-07" miejscowosc="Warszawa">
   <sprzedawca>
     <nazwa>Komputerek Sp. z o.o.</nazwa>
     <adres>ul. Przykładowa 1, 00-001 Warszawa</adres>
@@ -11,11 +11,16 @@
     <adres>ul. Testowa 5, 30-001 Kraków</adres>
     <nip>1111111111</nip>
   </nabywca>
+  <platnosc>
+    <sposob>przelew</sposob>
+    <termin>2026-12-21</termin>
+    <bank>Bank Przykładowy</bank>
+    <konto>00 0000 0000 0000 0000 0000 0000</konto>
+  </platnosc>
   <pozycje>
-    <pozycja><nazwa>Mysz</nazwa><ilosc>1</ilosc><cena>150.00</cena></pozycja>
-    <pozycja><nazwa>Klawiatura</nazwa><ilosc>1</ilosc><cena>320.00</cena></pozycja>
-    <pozycja><nazwa>Mysz</nazwa><ilosc>2</ilosc><cena>150.00</cena></pozycja>
-    <pozycja><nazwa>Monitor</nazwa><ilosc>1</ilosc><cena>899.00</cena></pozycja>
-    <pozycja><nazwa>Podkładka</nazwa><ilosc>1</ilosc><cena>79.00</cena></pozycja>
+    <pozycja><nazwa>Mysz</nazwa><jm>szt.</jm><ilosc>1</ilosc><cena>50.00</cena><vat>23</vat></pozycja>
+    <pozycja><nazwa>Klawiatura</nazwa><jm>szt.</jm><ilosc>1</ilosc><cena>120.00</cena><vat>23</vat></pozycja>
+    <pozycja><nazwa>Mysz</nazwa><jm>szt.</jm><ilosc>2</ilosc><cena>50.00</cena><vat>23</vat></pozycja>
+    <pozycja><nazwa>Monitor</nazwa><jm>szt.</jm><ilosc>1</ilosc><cena>899.00</cena><vat>23</vat></pozycja>
   </pozycje>
 </faktura>
