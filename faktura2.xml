@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="faktura.xsl"?>
+<faktura numer="2/12/2026" data="2026-12-07" sprzedaz="2026-12-07" miejscowosc="Wrocław">
+  <sprzedawca>
+    <nazwa>Biurex s.c.</nazwa>
+    <adres>ul. Wymyślona 10, 50-001 Wrocław</adres>
+    <nip>2222222222</nip>
+  </sprzedawca>
+  <nabywca>
+    <nazwa>Firma Testowa</nazwa>
+    <adres>ul. Próbna 3, 80-001 Gdańsk</adres>
+    <nip>3333333333</nip>
+  </nabywca>
+  <platnosc>
+    <sposob>przelew</sposob>
+    <termin>2026-12-21</termin>
+    <bank>Bank Testowy</bank>
+    <konto>00 0000 0000 0000 0000 0000 0000</konto>
+  </platnosc>
+  <pozycje>
+    <pozycja><nazwa>Zeszyt</nazwa><jm>szt.</jm><ilosc>10</ilosc><cena>4.50</cena><vat>23</vat></pozycja>
+    <pozycja><nazwa>Długopis</nazwa><jm>szt.</jm><ilosc>20</ilosc><cena>2.00</cena><vat>23</vat></pozycja>
+    <pozycja><nazwa>Zeszyt</nazwa><jm>szt.</jm><ilosc>5</ilosc><cena>4.50</cena><vat>23</vat></pozycja>
+    <pozycja><nazwa>Segregator</nazwa><jm>szt.</jm><ilosc>3</ilosc><cena>12.00</cena><vat>23</vat></pozycja>
+    <pozycja><nazwa>Długopis</nazwa><jm>szt.</jm><ilosc>10</ilosc><cena>2.00</cena><vat>23</vat></pozycja>
+    <pozycja><nazwa>Książka</nazwa><jm>szt.</jm><ilosc>2</ilosc><cena>40.00</cena><vat>5</vat></pozycja>
+  </pozycje>
+</faktura>

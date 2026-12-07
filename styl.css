@@ -1,0 +1,54 @@
+body { margin: 0; font-family: Arial, sans-serif; color: #000; }
+.faktura {
+  position: relative; width: 1024px; height: 723px;
+  background: url("blankiet.jpg") no-repeat; background-size: 100% 100%;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+.pole, .wiersz span { position: absolute; font-size: 13px; white-space: nowrap; }
+
+/* sprzedawca, numer, daty */
+.s-nazwa { left: 150px; top: 44px; }
+.s-adres { left: 142px; top: 82px; }
+.s-nip { left: 140px; top: 126px; }
+.numer { left: 396px; width: 175px; top: 104px; text-align: center; font-size: 18px !important; font-weight: bold; }
+.miejsce { left: 690px; top: 56px; }
+.dzien { left: 780px; top: 91px; }
+.rok { left: 912px; top: 91px; }
+.sprzedaz { left: 820px; top: 126px; }
+
+/* nabywca */
+.n-nazwa { left: 260px; top: 168px; }
+.n-adres { left: 160px; top: 201px; }
+.n-nip { left: 750px; top: 201px; }
+
+/* wiersze tabeli */
+.wiersz { position: absolute; left: 0; width: 100%; height: 27px; line-height: 27px; }
+.w1 { top: 278px; } .w2 { top: 305px; } .w3 { top: 332px; } .w4 { top: 359px; } .w5 { top: 386px; }
+
+/* zestawienie VAT */
+.r23 { top: 418px; } .r8 { top: 445px; } .r5 { top: 472px; } .r0 { top: 499px; }
+.razem { top: 581px; font-weight: bold; }
+
+/* kolumny */
+.lp { left: 80px; width: 20px; text-align: center; }
+.nazwa { left: 106px; }
+.miara { left: 413px; width: 43px; text-align: center; }
+.ilosc { left: 456px; width: 61px; text-align: center; }
+.stawka { left: 716px; width: 47px; text-align: center; }
+.cena-zl, .netto-zl, .podatek-zl, .brutto-zl { text-align: right; }
+.cena-gr, .netto-gr, .podatek-gr, .brutto-gr { text-align: center; }
+.cena-zl { left: 518px; width: 56px; }      .cena-gr { left: 578px; width: 36px; }
+.netto-zl { left: 615px; width: 61px; }     .netto-gr { left: 679px; width: 37px; }
+.podatek-zl { left: 764px; width: 56px; }   .podatek-gr { left: 824px; width: 36px; }
+.brutto-zl { left: 861px; width: 70px; }    .brutto-gr { left: 934px; width: 37px; }
+
+/* płatność */
+.sposob { left: 145px; top: 436px; }
+.termin { left: 465px; top: 436px; }
+.bank { left: 145px; top: 465px; }
+.konto { left: 145px; top: 495px; }
+.zaplata-zl { left: 140px; width: 100px; top: 536px; text-align: center; font-weight: bold; }
+.zaplata-gr { left: 263px; width: 43px; top: 536px; text-align: center; font-weight: bold; }
+
+.blad { position: absolute; left: 80px; top: 2px; color: red; font-weight: bold; }
+@page { size: A4 landscape; margin: 0; }
